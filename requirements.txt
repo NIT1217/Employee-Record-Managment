@@ -1,3 +1,5 @@
-sqlalchemy
-pydantic
 fastapi
+pydantic
+sqlalchemy
+uvicorn
+

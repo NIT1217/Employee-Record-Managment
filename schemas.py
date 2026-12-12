@@ -19,7 +19,6 @@ class EmployeeUpdate(EmployeeBase):
 class EmployeeOut(EmployeeBase):
     id:int
     
-    
     class Config:
         orm_mode=True
         
